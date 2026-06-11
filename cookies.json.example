@@ -1,0 +1,7 @@
+{
+    "cookies": [
+        ["YNOTE_CSTK", "替换为实际值", ".note.youdao.com", "/"],
+        ["YNOTE_LOGIN", "替换为实际值", ".note.youdao.com", "/"],
+        ["YNOTE_SESS", "替换为实际值", ".note.youdao.com", "/"]
+    ]
+}
