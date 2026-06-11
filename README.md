@@ -1,8 +1,8 @@
-# youdaonote-pull （有道云笔记 → 思源笔记 迁移工具集）
+# youdaonote-pull （有道云笔记 → Markdown 转换工具集）
 
-把**有道云笔记**完整迁移到**思源笔记**的一套脚本。
+把**有道云笔记**完整转换为 **Markdown** 的一套脚本（转出的 Markdown 可导入思源笔记、Obsidian 等任意支持 Markdown 的工具）。
 
-本项目是在 [DeppWang/youdaonote-pull](https://github.com/DeppWang/youdaonote-pull) 的基础上做的增强：原工具能把有道云笔记批量导出为 Markdown，但对**有道新版编辑器（JSON 格式）里的表格**处理有缺陷——表格单元格里的多级列表、图片等富内容会被截断，**每个单元格只保留第一行**。本项目新增了三个脚本来修复这一问题，并让结果在思源里完美呈现。
+本项目是在 [DeppWang/youdaonote-pull](https://github.com/DeppWang/youdaonote-pull) 的基础上做的增强：原工具能把有道云笔记批量导出为 Markdown，但对**有道新版编辑器（JSON 格式）里的表格**处理有缺陷——表格单元格里的多级列表、图片等富内容会被截断，**每个单元格只保留第一行**。本项目新增了三个脚本来修复这一问题，让转出的 Markdown 完整无损。
 
 > 致谢：批量导出与有道 API 的逆向整理来自 [DeppWang/youdaonote-pull](https://github.com/DeppWang/youdaonote-pull)。
 
